@@ -1,0 +1,6 @@
+# Dependencies and supported Python are defined in pyproject.toml.
+# This installs the backend in editable mode so pip enforces requires-python (3.10–3.13)
+# before resolving python-jobspy / numpy — avoiding broken builds on Python 3.14+.
+#
+# pip install -r requirements.txt
+-e .
